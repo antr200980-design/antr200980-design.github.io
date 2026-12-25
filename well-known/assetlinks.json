@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.ahmedmahrous.contracting",
-        "sha256_cert_fingerprints": ["91:BB:AD:8C:1B:61:B7:75:E7:C6:1E:61:6C:5A:D3:05:4A:17:EB:54:93:88:A0:4D:AF:3A:A9:FD:DE:EC:0B:3F"]
-      }
-    }]
